@@ -1,13 +1,6 @@
 package tomeko.screenshotmessageenhancer
 
-//? if forge {
-/*import cc.polyfrost.oneconfig.events.EventManager
-import cc.polyfrost.oneconfig.events.event.ShutdownEvent
-import cc.polyfrost.oneconfig.libs.eventbus.Subscribe
-import net.minecraftforge.fml.common.Mod
-import net.minecraftforge.fml.common.event.FMLInitializationEvent
-import net.minecraftforge.fml.common.event.FMLPostInitializationEvent
-*///?} elif ornithe {
+//? if ornithe {
 //import net.ornithemc.osl.entrypoints.api.ModInitializer
 //?} else {
 import net.fabricmc.api.ClientModInitializer
@@ -16,14 +9,6 @@ import tomeko.screenshotmessageenhancer.commands.*
 import tomeko.screenshotmessageenhancer.config.*
 import tomeko.screenshotmessageenhancer.utils.*
 
-//? if forge {
-/*@Mod(
-    name = Constants.MOD_NAME,
-    modid = Constants.MOD_ID,
-    version = Constants.MOD_VERSION,
-    modLanguageAdapter = "cc.polyfrost.oneconfig.utils.KotlinLanguageAdapter"
-)
-*///?}
 class ScreenshotMessageEnhancer
 //? if ornithe {
 //: ModInitializer
@@ -31,24 +16,14 @@ class ScreenshotMessageEnhancer
     : ClientModInitializer
 //?}
 {
-    //? if forge {
-    //@Mod.EventHandler
-    //?} else {
     override
-    //?}
     fun
     //? if fabric {
             onInitializeClient(
         //?} else {
         //init(
         //?}
-        //? if forge {
-        //event: FMLInitializationEvent
-        //?}
     ) {
-        //? if forge {
-        //EventManager.INSTANCE.register(this)
-        //?}
 
         ScreenshotMessageEnhancerCommand.register()
         SMEScreenshotCopyCommand.register()

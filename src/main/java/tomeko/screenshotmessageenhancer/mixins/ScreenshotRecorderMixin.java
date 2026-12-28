@@ -70,8 +70,6 @@ public abstract class ScreenshotRecorderMixin {
                     //"saveScreenshot(Ljava/io/File;Ljava/lang/String;IILnet/minecraft/client/shader/Framebuffer;)Lnet/minecraft/util/IChatComponent;",
                     //?} elif >= 1.21.11 {
                     "grab(Ljava/io/File;Ljava/lang/String;Lcom/mojang/blaze3d/pipeline/RenderTarget;ILjava/util/function/Consumer;)V",
-            //?} else {
-            //"grab(Ljava/io/File;Ljava/lang/String;Lcom/mojang/blaze3d/pipeline/RenderTarget;Ljava/util/function/Consumer;)V",
             //?}
             at = @At("HEAD"),
             cancellable = true
